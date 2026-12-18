@@ -487,7 +487,7 @@ const CONTENT = {
     { img: "work-alpatova-01.jpg",   video: "", by: "Anna Alpatova",
       roles: ["AI Visual Artist"], alt: "Product photography for a lip gloss campaign" },
 
-    { img: "work-buchugasov-01.jpg", video: "https://youtu.be/hFWyrPspgww", by: "Vladislav Zaitsev",
+    { img: "work-buchugasov-01.jpg", video: "https://youtu.be/YmCXXOffeYk", by: "Vladislav Zaitsev",
       roles: ["Director", "Cinematographer", "Editor"], alt: "" },
 
     { img: "work-zarubina-01.jpg",   video: "", by: "Alisa Zarubina",
